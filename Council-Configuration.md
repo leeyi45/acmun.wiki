@@ -51,4 +51,40 @@ However, some countries may have odd names that cannot be used as a file name, s
       <P5Veto>false</P5Veto>
     </Country>
 
-Then, instead of looking for `Côte d’Ivoire.jpg"`, the program uses `Ivory Coast.jpg` instead.
+Then, instead of looking for `Côte d’Ivoire.jpg`, the program uses `Ivory Coast.jpg` instead.
+
+## Settings
+The settings section contains the various settings that the program will load as a default. You can change this while the program is running, but they won't be saved to the file.
+
+The section looks something like this:
+  
+    <Settings>
+      <FiftyPlus1>false</FiftyPlus1>
+      <TwoThirdPlus1>false</TwoThirdPlus1>
+      <GSLSpeakTime>90</GSLSpeakTime>
+      <UnmodSpeakTime>300</UnmodSpeakTime>
+      <UnmodSummaryTime>60</UnmodSummaryTime>
+      <ModSpeakTime>60</ModSpeakTime>
+      <ModTotalTime>600</ModTotalTime>
+      <DebateSpeakTime>90</DebateSpeakTime>
+      <ResoReadTime>180</ResoReadTime>
+      <SaveSpeakTime>true</SaveSpeakTime>
+      <SaveMotions>true</SaveMotions>
+      <TrackDebate>false</TrackDebate>
+      <DebateSpeakCount>2</DebateSpeakCount>
+    </Settings>
+
+Noting that all time settings are in seconds, going through each setting:
+
+1. FiftyPlus1 - When set to `true`, procedural votes will require 1 more vote for than a 50% majority to pass
+2. TwoThirdPlus1 - When set to `true`, substantive votes will require 1 more vote for than two thirds majority to pass
+3. GSLSpeakTime - Default value for speaking time on the GSL
+4. UnmodSpeakTime - Default value in for unmoderated caucuses
+5. UnmodSummaryTime - Default value in for time given to the speaker to summarize an unmoderated caucus
+6. ModSpeakTime - Default value given for each speaker in a moderated caucus
+7. ModTotalTime - Default value given for the total duration of a moderated caucus
+8. DebateSpeakTime - Default value for speakers during closed debate
+9. ResoReadTime - Default value for reading a resolution after it has been introduced
+10. SaveMotions - When set to `true`, the program will save the different motions raised by delegates, regardless of whether they pass or fail
+11. TrackDebate - When set to `true`, the program will generate a text file containing the events of the council as tracked by itself
+12. DebateSpeakCount - Default number of speakers per side for closed debate
