@@ -12,12 +12,12 @@ Each conf.xml has four separate sections, which will be explained in more detail
 This section contains all the data for the different countries, or delegations that will be available within your council.
 Each country element looks something like this:
 
-`<Country>
-  <Name>Islamic Republic of Afghanistan</Name>
-  <Shortf>Afghanistan</Shortf>
-  <Observer>false</Observer>
-  <P5Veto>false</P5Veto>
-</Country>`
+    <Country>
+      <Name>Islamic Republic of Afghanistan</Name>
+      <Shortf>Afghanistan</Shortf>
+      <Observer>false</Observer>
+      <P5Veto>false</P5Veto>
+    </Country>
 
 `<Name>` specifies the full name of that country, while `<Shortf>` gives the short form that is used to make selecting that delegation a lot easier.
 
@@ -28,12 +28,12 @@ If you place a flag image file in the `flags` folder with the name you use in `<
 
 However, some countries may have odd names that cannot be used as a file name, so to manually specify a flag file name to look for you use the `<AltName>` tag, just like with Ivory Coast.
 
-`<Country>
-  <Name>Republic of Côte d’Ivoire</Name>
-  <Shortf>Côte d’Ivoire</Shortf>
-  <AltName>Ivory Coast</AltName>	
-  <Observer>false</Observer>
-  <P5Veto>false</P5Veto>
-</Country>`
+    <Country>
+      <Name>Republic of Côte d’Ivoire</Name>
+      <Shortf>Côte d’Ivoire</Shortf>
+      <AltName>Ivory Coast</AltName>	
+      <Observer>false</Observer>
+      <P5Veto>false</P5Veto>
+    </Country>
 
 Then, instead of looking for `Côte d’Ivoire.jpg", the program uses `Ivory Coast.jpg` instead.
