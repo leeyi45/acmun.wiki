@@ -2,11 +2,26 @@
 
 ## conf.xml
 
-Upon loading, the program automatically searches for an xml file called "conf.xml" from which it will load its settings. If you don't have a conf.xml file set up, you can always just download the default one and use it.
+Upon loading, the program automatically searches for an xml file called "conf.xml" from which it will load its settings. If you don't have a conf.xml file set up, or if you would like to see an example, you can always just download the default one and use it.
 
 Inside the program itself you can also manually load a settings file, so you don't have to restart the program even if you need to change the settings.
 
 Each conf.xml has four separate sections, which will be explained in more detail below
+
+## Council And Topics
+This section contains the display information needed for the program
+
+Under the council element, the `<Name` element is used to specify the name that is displayed by the program while it is running.
+
+You can also specify the different issues that your council will be debating upon in the topics, section, which looks something like this:
+
+    <Topics>
+      <Topic>Issue 1</Topic>
+      <Topic>Issue 2</Topic>
+      <Topic>Issue 3</Topic>
+    </Topics>
+
+You can specify any number of topics that you'd like, and you will be able to select from all of them from inside the program
 
 ## Countries
 This section contains all the data for the different countries, or delegations that will be available within your council.
