@@ -51,4 +51,4 @@ However, some countries may have odd names that cannot be used as a file name, s
       <P5Veto>false</P5Veto>
     </Country>
 
-Then, instead of looking for `Côte d’Ivoire.jpg", the program uses `Ivory Coast.jpg` instead.
+Then, instead of looking for `Côte d’Ivoire.jpg"`, the program uses `Ivory Coast.jpg` instead.
