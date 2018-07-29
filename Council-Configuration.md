@@ -11,7 +11,7 @@ Each conf.xml has four separate sections, which will be explained in more detail
 ## Council And Topics
 This section contains the display information needed for the program
 
-Under the council element, the `<Name` element is used to specify the name that is displayed by the program while it is running.
+Under the council element, the `<Name>` element is used to specify the name that is displayed by the program while it is running.
 
 You can also specify the different issues that your council will be debating upon in the topics, section, which looks something like this:
 
