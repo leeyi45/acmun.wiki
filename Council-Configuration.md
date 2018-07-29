@@ -36,8 +36,8 @@ Each country element looks something like this:
 
 `<Name>` specifies the full name of that country, while `<Shortf>` gives the short form that is used to make selecting that delegation a lot easier.
 
-`<Observer>`, when set to true, does exactly what it says and excludes them during substantive votes.
-`<P5Veto>`, when set to true, gives that delegation veto powers, much like in the UNSC. Note that you can give any number of delegations the veto power, but by default it is given to the UK, US, Russia, France and China.
+`<Observer>`, when set to `true`, does exactly what it says and excludes them during substantive votes.
+`<P5Veto>`, when set to `true`, gives that delegation veto powers, much like in the UNSC. Note that you can give any number of delegations the veto power, but by default it is given to the UK, US, Russia, France and China.
 
 If you place a flag image file in the `flags` folder with the name you use in `<Shortf>`, the program will automatically display that flag when that delegation is making a speech.
 
