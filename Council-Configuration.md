@@ -53,6 +53,8 @@ However, some countries may have odd names that cannot be used as a file name, s
 
 Then, instead of looking for `Côte d’Ivoire.jpg`, the program uses `Ivory Coast.jpg` instead.
 
+There's no limit to how many delegations you can add to a council, so add as many as you like!
+
 ## Settings
 The settings section contains the various settings that the program will load as a default. You can change this while the program is running, but they won't be saved to the file.
 
