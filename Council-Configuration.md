@@ -90,3 +90,31 @@ Noting that all time settings are in seconds, going through each setting:
 10. SaveMotions - When set to `true`, the program will save the different motions raised by delegates, regardless of whether they pass or fail
 11. TrackDebate - When set to `true`, the program will generate a text file containing the events of the council as tracked by itself
 12. DebateSpeakCount - Default number of speakers per side for closed debate
+
+## Motions
+You can also customize how motions behave using the motions section. By default, the usual motions are already there, and they have to be there for the program to load, but you can add on other motions as well.
+
+Every motion consists of the following:
+
+    <Motion>
+      <Disruptiveness>3</Disruptiveness>
+      <Text>to divide the question</Text>
+      <Id>divide_qn</Id>
+      <Name>Divide the Question</Name>
+      <Duration>false</Duration>
+      <SpeakTime>false</SpeakTime>
+      <Topic>false</Topic>
+    </Motion>
+
+1. Disruptiveness - An integer value indicating how disruptive the motion is relative to others. This controls how the motions are sorted on the motions page.
+
+2. Text - A rough description of the motion (this tag is currently not in use and will likely be removed in the future. It is okay to leave this blank)
+
+3. Id - The unique ID for the motion type. The default motions already have predefined IDs, so if you are creating a custom motion, do not use the existing IDs, and if you are changing the default ones do not change this value
+
+4. Name - The name of the motion, pretty self-explanatory
+5. Duration - When set to `true`, the motion requires a total duration to be specified upon creation
+6. SpeakTime - When set to `true`, the motion requires a specific time to be specified for individual speakers upon creation
+7. Topic - When set to `true`, the motion requires a topic to be specified upon creation
+
+Creating your own custom motions will make them available on the motions page to be added and voted upon.
